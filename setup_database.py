@@ -8,7 +8,7 @@ def setup_dummy_database():
     # 1. Ensure directory exists
     if not os.path.exists(DB_DIR):
         os.makedirs(DB_DIR)
-        print(f"📁 Created directory: {DB_DIR}")
+        print(f" Created directory: {DB_DIR}")
 
     conn = sqlite3.connect(DB_PATH)
     cursor = conn.cursor()
@@ -80,8 +80,7 @@ def setup_dummy_database():
 
     conn.commit()
     conn.close()
-    print(f"✅ SQLite Database successfully initialized at `{DB_PATH}` with {len(sample_data)} rows!")
+    print(f" SQLite Database successfully initialized at `{DB_PATH}` with {len(sample_data)} rows!")
 
 if __name__ == "__main__":
     setup_dummy_database()
-    

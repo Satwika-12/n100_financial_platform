@@ -44,7 +44,7 @@ def init_db(conn):
 
 def run_sprint2_engine():
     if not os.path.exists(DB_PATH):
-        print(f"⚠️ Database not found at {DB_PATH}. Please make sure your SQLite file exists.")
+        print(f" Database not found at {DB_PATH}. Please make sure your SQLite file exists.")
         return
 
     conn = sqlite3.connect(DB_PATH)
@@ -62,7 +62,7 @@ def run_sprint2_engine():
     try:
         df = pd.read_sql_query(query, conn)
     except Exception as e:
-        print(f"⚠️ Could not read company_financials table: {e}")
+        print(f" Could not read company_financials table: {e}")
         print("Note: Ensure your source table exists in SQLite database.")
         conn.close()
         return
@@ -186,9 +186,9 @@ def run_sprint2_engine():
 
     # Export CSV
     generate_capital_allocation_csv(capital_allocation_records)
-    print("✅ Financial Ratio Engine executed successfully!")
-    print("✅ `financial_ratios` table populated in SQLite.")
-    print("✅ `output/capital_allocation.csv` generated.")
+    print(" Financial Ratio Engine executed successfully!")
+    print(" `financial_ratios` table populated in SQLite.")
+    print(" `output/capital_allocation.csv` generated.")
 
 if __name__ == "__main__":
     run_sprint2_engine()
