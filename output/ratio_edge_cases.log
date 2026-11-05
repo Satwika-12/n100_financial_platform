@@ -551,3 +551,5 @@
 2026-11-05 11:50:27,744 - INFO - [LEVERAGE FLAG SUPPRESSED] High D/E allowed for Financials sector.
 2026-11-05 11:50:27,744 - INFO - [SECTOR CARVE-OUT] Applied sector-relative ROCE benchmark for Financials.
 2026-11-05 11:50:27,744 - INFO - [LEVERAGE FLAG SUPPRESSED] High D/E allowed for Financials sector.
+2026-11-05 13:19:55,723 - INFO - NumExpr defaulting to 12 threads.
+2026-11-05 13:19:56,740 - INFO - [LEVERAGE FLAG SUPPRESSED] High D/E allowed for Financials sector.
