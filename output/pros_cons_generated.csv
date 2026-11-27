@@ -1,0 +1,185 @@
+company_id,type,rule_id,text,confidence_pct
+ABB,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+ABB,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+ADANIENSOL,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+ADANIENSOL,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+ADANIENT,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+ADANIENT,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+ADANIGREEN,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+ADANIGREEN,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+ADANIPORTS,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+ADANIPORTS,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+ADANIPOWER,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+ADANIPOWER,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+AMBUJACEM,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+AMBUJACEM,con,CON_05,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,82.0
+APOLLOHOSP,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+APOLLOHOSP,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+ASIANPAINT,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+ASIANPAINT,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+ATGL,pro,PRO_12,Growing asset base funded by internal accruals reflects self-sustaining growth,76.0
+ATGL,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+AXISBANK,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+AXISBANK,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+BAJAJ-AUTO,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+BAJAJ-AUTO,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+BAJAJFINSV,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+BAJAJFINSV,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+BAJAJHLDNG,pro,PRO_12,Growing asset base funded by internal accruals reflects self-sustaining growth,76.0
+BAJAJHLDNG,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+BAJFINANCE,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+BAJFINANCE,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+BANKBARODA,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+BANKBARODA,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+BEL,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+BEL,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+BHARTIARTL,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+BHARTIARTL,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+BHEL,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+BHEL,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+BOSCHLTD,pro,PRO_12,Growing asset base funded by internal accruals reflects self-sustaining growth,76.0
+BOSCHLTD,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+BPCL,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+BPCL,con,CON_05,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,82.0
+BRITANNIA,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+BRITANNIA,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+CANBK,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+CANBK,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+CHOLAFIN,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+CHOLAFIN,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+CIPLA,pro,PRO_12,Growing asset base funded by internal accruals reflects self-sustaining growth,76.0
+CIPLA,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+COALINDIA,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+COALINDIA,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+DABUR,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+DABUR,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+DIVISLAB,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+DIVISLAB,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+DLF,pro,PRO_12,Growing asset base funded by internal accruals reflects self-sustaining growth,76.0
+DLF,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+DMART,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+DMART,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+DRREDDY,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+DRREDDY,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+EICHERMOT,pro,PRO_12,Growing asset base funded by internal accruals reflects self-sustaining growth,76.0
+EICHERMOT,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+GAIL,pro,PRO_12,Growing asset base funded by internal accruals reflects self-sustaining growth,76.0
+GAIL,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+GODREJCP,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+GODREJCP,con,CON_04,Company reported a net loss in the most recent financial year,95.0
+GRASIM,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+GRASIM,con,CON_09,Earnings per share declining for 3 consecutive years reflects deteriorating profitability,80.0
+HAL,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+HAL,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+HAVELLS,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+HAVELLS,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+HCLTECH,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+HCLTECH,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+HDFCBANK,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+HDFCBANK,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+HDFCLIFE,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+HDFCLIFE,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+HEROMOTOCO,pro,PRO_12,Growing asset base funded by internal accruals reflects self-sustaining growth,76.0
+HEROMOTOCO,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+HINDALCO,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+HINDALCO,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+HINDUNILVR,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+HINDUNILVR,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+ICICIBANK,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+ICICIBANK,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+ICICIGI,pro,PRO_12,Growing asset base funded by internal accruals reflects self-sustaining growth,76.0
+ICICIGI,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+ICICIPRULI,pro,PRO_12,Growing asset base funded by internal accruals reflects self-sustaining growth,76.0
+ICICIPRULI,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+INDIGO,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+INDIGO,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+INDUSINDBK,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+INDUSINDBK,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+INFY,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+INFY,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+IOC,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+IOC,con,CON_05,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,82.0
+IRCTC,pro,PRO_12,Growing asset base funded by internal accruals reflects self-sustaining growth,76.0
+IRCTC,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+IRFC,pro,PRO_12,Growing asset base funded by internal accruals reflects self-sustaining growth,76.0
+IRFC,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+ITC,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+ITC,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+JINDALSTEL,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+JINDALSTEL,con,CON_05,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,82.0
+JIOFIN,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+JIOFIN,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+JSWENERGY,pro,PRO_12,Growing asset base funded by internal accruals reflects self-sustaining growth,76.0
+JSWENERGY,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+JSWSTEEL,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+JSWSTEEL,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+KOTAKBANK,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+KOTAKBANK,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+LICI,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+LICI,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+LODHA,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+LODHA,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+LT,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+LT,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+LTIM,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+LTIM,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+M&M,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+M&M,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+MARUTI,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+MARUTI,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+MOTHERSON,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+MOTHERSON,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+NAUKRI,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+NAUKRI,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+NESTLEIND,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+NESTLEIND,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+NHPC,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+NHPC,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+NTPC,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+NTPC,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+ONGC,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+ONGC,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+PFC,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+PFC,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+PIDILITIND,pro,PRO_12,Growing asset base funded by internal accruals reflects self-sustaining growth,76.0
+PIDILITIND,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+PNB,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+PNB,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+POWERGRID,pro,PRO_12,Growing asset base funded by internal accruals reflects self-sustaining growth,76.0
+POWERGRID,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+RECLTD,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+RECLTD,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+RELIANCE,pro,PRO_12,Growing asset base funded by internal accruals reflects self-sustaining growth,76.0
+RELIANCE,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+SBILIFE,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+SBILIFE,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+SBIN,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+SBIN,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+SHREECEM,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+SHREECEM,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+SHRIRAMFIN,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+SHRIRAMFIN,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+SIEMENS,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+SIEMENS,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+SUNPHARMA,pro,PRO_12,Growing asset base funded by internal accruals reflects self-sustaining growth,76.0
+SUNPHARMA,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+TATACONSUM,pro,PRO_12,Growing asset base funded by internal accruals reflects self-sustaining growth,76.0
+TATACONSUM,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+TATAMOTORS,pro,PRO_12,Growing asset base funded by internal accruals reflects self-sustaining growth,76.0
+TATAMOTORS,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+TATAPOWER,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+TATAPOWER,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+TATASTEEL,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+TATASTEEL,con,CON_05,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,82.0
+TCS,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+TCS,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+TECHM,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+TECHM,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+TITAN,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+TITAN,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+TORNTPHARM,pro,PRO_12,Growing asset base funded by internal accruals reflects self-sustaining growth,76.0
+TORNTPHARM,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+TRENT,pro,PRO_04,Established market presence in Nifty 100 supports operational stability,61.0
+TRENT,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0
+TVSMOTOR,pro,PRO_12,Growing asset base funded by internal accruals reflects self-sustaining growth,76.0
+TVSMOTOR,con,CON_03,Sustaining peak operating margins amid competitive intensity remains a key monitorable,61.0

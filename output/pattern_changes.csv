@@ -1,0 +1,25 @@
+company_id,sector,previous_year,previous_pattern,latest_year,latest_pattern,transition
+ADANIPORTS,Industrials,Mar 2024,Deleveraging,Mar 2024,Cash Cow / Shareholder Return,Deleveraging -> Cash Cow / Shareholder Return
+ADANIPOWER,Energy,Mar 2024,Deleveraging,Mar 2024,Cash Cow / Shareholder Return,Deleveraging -> Cash Cow / Shareholder Return
+AXISBANK,Financials,Mar 2023,Aggressive Reinvestor,Mar 2024,Distress Signal,Aggressive Reinvestor -> Distress Signal
+BAJAJ-AUTO,Consumer Discretionary,Mar 2024,Deleveraging,Mar 2024,Cash Cow / Shareholder Return,Deleveraging -> Cash Cow / Shareholder Return
+BANKBARODA,Financials,Mar 2023,Cash Burn / CapEx,Mar 2024,Distress Signal,Cash Burn / CapEx -> Distress Signal
+BPCL,Energy,Mar 2024,Deleveraging,Mar 2024,Cash Cow / Shareholder Return,Deleveraging -> Cash Cow / Shareholder Return
+BRITANNIA,Consumer Staples,Mar 2024,Deleveraging,Mar 2024,Cash Cow / Shareholder Return,Deleveraging -> Cash Cow / Shareholder Return
+CANBK,Financials,Mar 2023,Distress Signal,Mar 2024,Cash Cow / Shareholder Return,Distress Signal -> Cash Cow / Shareholder Return
+DIVISLAB,Healthcare,Mar 2024,Deleveraging,Mar 2024,Cash Cow / Shareholder Return,Deleveraging -> Cash Cow / Shareholder Return
+HDFCBANK,Financials,Mar 2023,Balanced Compounder,Mar 2024,Cash Cow / Shareholder Return,Balanced Compounder -> Cash Cow / Shareholder Return
+HEROMOTOCO,Consumer Discretionary,Mar 2024,Cash Cow / Shareholder Return,Mar 2024,Deleveraging,Cash Cow / Shareholder Return -> Deleveraging
+ICICIBANK,Financials,Mar 2023,Distress Signal,Mar 2024,Aggressive Reinvestor,Distress Signal -> Aggressive Reinvestor
+ICICIPRULI,Financials,Mar 2024,Turnaround / Transition,Mar 2024,Deleveraging,Turnaround / Transition -> Deleveraging
+INDUSINDBK,Financials,Mar 2023,Distress Signal,Mar 2024,Cash Burn / CapEx,Distress Signal -> Cash Burn / CapEx
+IOC,Energy,Mar 2024,Deleveraging,Mar 2024,Cash Cow / Shareholder Return,Deleveraging -> Cash Cow / Shareholder Return
+ITC,Consumer Staples,Mar 2024,Deleveraging,Mar 2024,Cash Cow / Shareholder Return,Deleveraging -> Cash Cow / Shareholder Return
+JIOFIN,Financials,Mar 2024,Deleveraging,Mar 2024,Turnaround / Transition,Deleveraging -> Turnaround / Transition
+KOTAKBANK,Financials,Mar 2023,Distress Signal,Mar 2024,Aggressive Reinvestor,Distress Signal -> Aggressive Reinvestor
+POWERGRID,Energy,Mar 2024,Cash Cow / Shareholder Return,Mar 2024,Deleveraging,Cash Cow / Shareholder Return -> Deleveraging
+SBIN,Financials,Mar 2023,Distress Signal,Mar 2024,Cash Cow / Shareholder Return,Distress Signal -> Cash Cow / Shareholder Return
+SHREECEM,Materials,Mar 2024,Deleveraging,Mar 2024,Cash Cow / Shareholder Return,Deleveraging -> Cash Cow / Shareholder Return
+SIEMENS,Industrials,Sep 2023,Aggressive Reinvestor,Sep 2024,Cash Cow / Shareholder Return,Aggressive Reinvestor -> Cash Cow / Shareholder Return
+TECHM,Information Technology,Mar 2024,Cash Cow / Shareholder Return,Mar 2024,Deleveraging,Cash Cow / Shareholder Return -> Deleveraging
+TRENT,Consumer Discretionary,Mar 2024,Deleveraging,Mar 2024,Cash Cow / Shareholder Return,Deleveraging -> Cash Cow / Shareholder Return

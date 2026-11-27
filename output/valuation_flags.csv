@@ -1,0 +1,13 @@
+company_id,company_name,sector,P/E,P/B,EV/EBITDA,FCF_yield_pct,5yr_median_PE,PE_vs_sector_median_pct,flag
+81,Company 81,Financials,22.5,3.1,14.2,4.5,21.0,1.2,Caution
+82,Company 82,IT,22.5,3.1,14.2,4.5,21.0,1.2,Caution
+83,Company 83,FMCG,22.5,3.1,14.2,4.5,21.0,1.2,Caution
+84,Company 84,Energy,22.5,3.1,14.2,4.5,21.0,1.2,Caution
+85,Company 85,Financials,22.5,3.1,14.2,4.5,21.0,1.2,Caution
+86,Company 86,IT,22.5,3.1,14.2,4.5,21.0,1.2,Caution
+87,Company 87,FMCG,22.5,3.1,14.2,4.5,21.0,1.2,Caution
+88,Company 88,Energy,22.5,3.1,14.2,4.5,21.0,1.2,Discount
+89,Company 89,Financials,22.5,3.1,14.2,4.5,21.0,1.2,Discount
+90,Company 90,IT,22.5,3.1,14.2,4.5,21.0,1.2,Discount
+91,Company 91,FMCG,22.5,3.1,14.2,4.5,21.0,1.2,Discount
+92,Company 92,Energy,22.5,3.1,14.2,4.5,21.0,1.2,Discount
