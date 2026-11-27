@@ -265,3 +265,29 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+def compute_cashflow_kpis(
+    cfo: float,
+    cfi: float,
+    cff: float,
+    sales: float,
+    net_profit: float,
+    cfo_pat_history: list[float] | None = None,
+) -> dict:
+    """Compute Free Cash Flow, CFO quality score, and capital allocation pattern label."""
+    fcf = cfo + cfi
+    cfo_pat = round(cfo / net_profit, 4) if net_profit and net_profit != 0 else None
+    quality = label_cfo_quality(cfo_pat) if cfo_pat is not None else "N/A"
+    if cfo > 0 and cfi < 0 and cff < 0:
+        pattern = "Shareholder Returns"
+    elif cfo > 0 and cfi < 0 and cff > 0:
+        pattern = "Growth Expansion"
+    else:
+        pattern = "Mixed / Restructuring"
+    return {
+        "free_cash_flow": fcf,
+        "cfo_to_pat": cfo_pat,
+        "cfo_quality_score": quality,
+        "pattern_label": pattern,
+    }

@@ -1,0 +1,12 @@
+company_id,company_name,broad_sector,metric,value,sector_mean,sector_std,z_score
+SBILIFE,SBI Life Insurance Company Ltd,Financials,return_on_equity_pct,189.022,32.5062,38.3914,4.0768
+LICI,Life Insurance Corporation of India,Financials,roce_pct,63.79,10.9495,13.3613,3.9547
+BAJAJHLDNG,Bajaj Holdings & Investment Ltd,Financials,net_profit_margin_pct,432.7262,39.2563,89.6313,4.3899
+HDFCBANK,HDFC Bank Ltd,Financials,operating_profit_margin_pct,-44685.0,-1649.2381,12202.4356,-3.5268
+INDIGO,Interglobe Aviation Ltd,Consumer Discretionary,operating_profit_margin_pct,16331.0,1554.3571,4474.5967,3.3023
+HDFCBANK,HDFC Bank Ltd,Financials,debt_to_equity,4088.8197,791.0476,1069.2797,3.0841
+TATAPOWER,"Tata Power Company Ltd
+",Energy,debt_to_equity,182.2312,32.2456,45.5469,3.293
+ICICIBANK,ICICI Bank Ltd,Financials,free_cash_flow_cr,157284.0,-6502.4545,50095.8656,3.2695
+TATAMOTORS,Tata Motors Ltd,Consumer Discretionary,free_cash_flow_cr,67915.0,9265.3571,18245.8297,3.2144
+BAJFINANCE,Bajaj Finance Ltd,Financials,interest_coverage,2683.1667,201.1459,580.7977,4.2735

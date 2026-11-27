@@ -1,0 +1,93 @@
+company_id,cluster_id,cluster_name,distance_from_centroid
+ABB,3,Distressed or Turnaround,0.0
+ADANIENSOL,4,Defensive Dividend Payers,1.1579
+ADANIENT,2,Value Cyclicals,0.2892
+ADANIGREEN,4,Defensive Dividend Payers,1.9616
+ADANIPORTS,1,High-Quality Compounders,0.5092
+ADANIPOWER,4,Defensive Dividend Payers,1.3089
+AMBUJACEM,0,Emerging Growth,1.0303
+APOLLOHOSP,2,Value Cyclicals,0.2689
+ASIANPAINT,2,Value Cyclicals,0.6351
+ATGL,2,Value Cyclicals,0.359
+AXISBANK,1,High-Quality Compounders,0.13
+BAJAJ-AUTO,2,Value Cyclicals,0.4081
+BAJAJFINSV,2,Value Cyclicals,0.8371
+BAJAJHLDNG,0,Emerging Growth,1.2407
+BAJFINANCE,1,High-Quality Compounders,0.1631
+BANKBARODA,1,High-Quality Compounders,0.1813
+BEL,2,Value Cyclicals,0.8286
+BHARTIARTL,1,High-Quality Compounders,0.7498
+BHEL,2,Value Cyclicals,1.12
+BOSCHLTD,0,Emerging Growth,1.082
+BPCL,2,Value Cyclicals,1.1111
+BRITANNIA,4,Defensive Dividend Payers,1.3978
+CANBK,2,Value Cyclicals,1.6139
+CHOLAFIN,1,High-Quality Compounders,0.1183
+CIPLA,0,Emerging Growth,1.248
+COALINDIA,0,Emerging Growth,1.8177
+DABUR,2,Value Cyclicals,0.1432
+DIVISLAB,0,Emerging Growth,0.7695
+DLF,2,Value Cyclicals,0.873
+DMART,0,Emerging Growth,1.2701
+DRREDDY,2,Value Cyclicals,0.4694
+EICHERMOT,2,Value Cyclicals,0.4609
+GAIL,4,Defensive Dividend Payers,1.0516
+GODREJCP,2,Value Cyclicals,0.6078
+GRASIM,2,Value Cyclicals,0.6021
+HAL,2,Value Cyclicals,0.7601
+HAVELLS,2,Value Cyclicals,1.1649
+HCLTECH,2,Value Cyclicals,0.3275
+HDFCBANK,2,Value Cyclicals,1.6154
+HDFCLIFE,4,Defensive Dividend Payers,2.1183
+HEROMOTOCO,1,High-Quality Compounders,0.1598
+HINDALCO,1,High-Quality Compounders,0.4611
+HINDUNILVR,1,High-Quality Compounders,0.7334
+ICICIBANK,2,Value Cyclicals,1.6134
+ICICIGI,0,Emerging Growth,1.2433
+ICICIPRULI,4,Defensive Dividend Payers,2.6988
+INDIGO,0,Emerging Growth,1.1893
+INDUSINDBK,1,High-Quality Compounders,0.2401
+INFY,0,Emerging Growth,1.0836
+IOC,2,Value Cyclicals,0.3807
+IRCTC,0,Emerging Growth,0.949
+IRFC,1,High-Quality Compounders,1.392
+ITC,0,Emerging Growth,0.4905
+JINDALSTEL,2,Value Cyclicals,0.2895
+JIOFIN,0,Emerging Growth,1.2252
+JSWENERGY,4,Defensive Dividend Payers,1.3025
+JSWSTEEL,2,Value Cyclicals,0.3506
+KOTAKBANK,2,Value Cyclicals,1.6228
+LICI,4,Defensive Dividend Payers,1.8327
+LODHA,4,Defensive Dividend Payers,0.6933
+LT,2,Value Cyclicals,0.407
+LTIM,2,Value Cyclicals,0.3655
+M&M,2,Value Cyclicals,0.1358
+MARUTI,0,Emerging Growth,1.086
+MOTHERSON,2,Value Cyclicals,0.4135
+NAUKRI,0,Emerging Growth,1.0769
+NESTLEIND,4,Defensive Dividend Payers,0.6409
+NHPC,0,Emerging Growth,1.0263
+NTPC,2,Value Cyclicals,0.5707
+ONGC,2,Value Cyclicals,0.238
+PFC,2,Value Cyclicals,0.7682
+PIDILITIND,2,Value Cyclicals,0.6519
+PNB,1,High-Quality Compounders,0.53
+POWERGRID,4,Defensive Dividend Payers,1.9651
+RECLTD,1,High-Quality Compounders,0.1664
+RELIANCE,2,Value Cyclicals,0.4691
+SBILIFE,4,Defensive Dividend Payers,1.8849
+SBIN,1,High-Quality Compounders,0.1605
+SHREECEM,2,Value Cyclicals,0.399
+SHRIRAMFIN,2,Value Cyclicals,0.5066
+SIEMENS,0,Emerging Growth,1.2095
+SUNPHARMA,2,Value Cyclicals,0.4638
+TATACONSUM,2,Value Cyclicals,0.504
+TATAMOTORS,2,Value Cyclicals,1.4478
+TATAPOWER,2,Value Cyclicals,0.3704
+TATASTEEL,2,Value Cyclicals,0.6173
+TCS,2,Value Cyclicals,0.9588
+TECHM,2,Value Cyclicals,1.426
+TITAN,2,Value Cyclicals,0.6995
+TORNTPHARM,2,Value Cyclicals,0.6128
+TRENT,2,Value Cyclicals,0.408
+TVSMOTOR,2,Value Cyclicals,0.2302
